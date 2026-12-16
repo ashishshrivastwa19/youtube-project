@@ -1,0 +1,5 @@
+How long is a single frame?
+
+At thirty frames per second, each frame lasts about thirty-three milliseconds.
+
+Double the frame rate, and each frame lasts half as long.

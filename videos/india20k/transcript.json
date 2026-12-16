@@ -1,0 +1,847 @@
+[
+  {
+    "word": "Ten",
+    "start": 0.035,
+    "end": 0.244
+  },
+  {
+    "word": "phones",
+    "start": 0.302,
+    "end": 0.592
+  },
+  {
+    "word": "under",
+    "start": 0.662,
+    "end": 0.824
+  },
+  {
+    "word": "twenty",
+    "start": 0.871,
+    "end": 1.115
+  },
+  {
+    "word": "thousand",
+    "start": 1.149,
+    "end": 1.428
+  },
+  {
+    "word": "rupees",
+    "start": 1.463,
+    "end": 1.73
+  },
+  {
+    "word": "in",
+    "start": 1.765,
+    "end": 1.823
+  },
+  {
+    "word": "India.",
+    "start": 1.869,
+    "end": 2.287
+  },
+  {
+    "word": "My",
+    "start": 2.566,
+    "end": 2.67
+  },
+  {
+    "word": "top",
+    "start": 2.717,
+    "end": 2.902
+  },
+  {
+    "word": "pick",
+    "start": 2.949,
+    "end": 3.111
+  },
+  {
+    "word": "saves",
+    "start": 3.17,
+    "end": 3.355
+  },
+  {
+    "word": "you",
+    "start": 3.379,
+    "end": 3.448
+  },
+  {
+    "word": "two",
+    "start": 3.483,
+    "end": 3.587
+  },
+  {
+    "word": "thousand.",
+    "start": 3.622,
+    "end": 4.052
+  },
+  {
+    "word": "Ten.",
+    "start": 4.331,
+    "end": 4.807
+  },
+  {
+    "word": "Vivo",
+    "start": 5.19,
+    "end": 5.468
+  },
+  {
+    "word": "T",
+    "start": 5.526,
+    "end": 5.608
+  },
+  {
+    "word": "five",
+    "start": 5.759,
+    "end": 5.991
+  },
+  {
+    "word": "Lite.",
+    "start": 6.049,
+    "end": 6.409
+  },
+  {
+    "word": "Strong",
+    "start": 6.745,
+    "end": 7.047
+  },
+  {
+    "word": "battery",
+    "start": 7.105,
+    "end": 7.372
+  },
+  {
+    "word": "life,",
+    "start": 7.43,
+    "end": 7.802
+  },
+  {
+    "word": "but",
+    "start": 7.988,
+    "end": 8.115
+  },
+  {
+    "word": "just",
+    "start": 8.15,
+    "end": 8.301
+  },
+  {
+    "word": "sixty-four",
+    "start": 8.348,
+    "end": 8.8
+  },
+  {
+    "word": "gigs",
+    "start": 8.847,
+    "end": 9.009
+  },
+  {
+    "word": "of",
+    "start": 9.044,
+    "end": 9.091
+  },
+  {
+    "word": "storage.",
+    "start": 9.137,
+    "end": 9.648
+  },
+  {
+    "word": "Nine.",
+    "start": 10.031,
+    "end": 10.519
+  },
+  {
+    "word": "OnePlus",
+    "start": 10.902,
+    "end": 11.366
+  },
+  {
+    "word": "N",
+    "start": 11.436,
+    "end": 11.645
+  },
+  {
+    "word": "six",
+    "start": 11.773,
+    "end": 12.016
+  },
+  {
+    "word": "X.",
+    "start": 12.074,
+    "end": 12.434
+  },
+  {
+    "word": "Huge",
+    "start": 12.713,
+    "end": 12.992
+  },
+  {
+    "word": "battery,",
+    "start": 13.026,
+    "end": 13.526
+  },
+  {
+    "word": "slow",
+    "start": 13.711,
+    "end": 13.99
+  },
+  {
+    "word": "fifteen",
+    "start": 14.071,
+    "end": 14.443
+  },
+  {
+    "word": "watt",
+    "start": 14.501,
+    "end": 14.698
+  },
+  {
+    "word": "charging.",
+    "start": 14.744,
+    "end": 15.243
+  },
+  {
+    "word": "Eight.",
+    "start": 15.847,
+    "end": 16.23
+  },
+  {
+    "word": "Eye",
+    "start": 16.358,
+    "end": 16.579
+  },
+  {
+    "word": "Q",
+    "start": 16.602,
+    "end": 16.73
+  },
+  {
+    "word": "Z",
+    "start": 16.881,
+    "end": 16.997
+  },
+  {
+    "word": "eleven",
+    "start": 17.24,
+    "end": 17.542
+  },
+  {
+    "word": "Lite.",
+    "start": 17.589,
+    "end": 17.856
+  },
+  {
+    "word": "Similar",
+    "start": 18.192,
+    "end": 18.529
+  },
+  {
+    "word": "specs",
+    "start": 18.564,
+    "end": 18.808
+  },
+  {
+    "word": "to",
+    "start": 18.843,
+    "end": 18.901
+  },
+  {
+    "word": "the",
+    "start": 18.947,
+    "end": 19.017
+  },
+  {
+    "word": "Vivo,",
+    "start": 19.052,
+    "end": 19.539
+  },
+  {
+    "word": "five",
+    "start": 19.69,
+    "end": 19.922
+  },
+  {
+    "word": "hundred",
+    "start": 19.957,
+    "end": 20.178
+  },
+  {
+    "word": "rupees",
+    "start": 20.213,
+    "end": 20.503
+  },
+  {
+    "word": "cheaper.",
+    "start": 20.549,
+    "end": 20.979
+  },
+  {
+    "word": "Seven.",
+    "start": 21.257,
+    "end": 21.733
+  },
+  {
+    "word": "Oppo",
+    "start": 21.919,
+    "end": 22.268
+  },
+  {
+    "word": "A",
+    "start": 22.349,
+    "end": 22.372
+  },
+  {
+    "word": "six",
+    "start": 22.477,
+    "end": 22.651
+  },
+  {
+    "word": "S.",
+    "start": 22.697,
+    "end": 22.999
+  },
+  {
+    "word": "Double",
+    "start": 23.382,
+    "end": 23.649
+  },
+  {
+    "word": "the",
+    "start": 23.672,
+    "end": 23.742
+  },
+  {
+    "word": "storage,",
+    "start": 23.777,
+    "end": 24.183
+  },
+  {
+    "word": "plus",
+    "start": 24.206,
+    "end": 24.404
+  },
+  {
+    "word": "forty-five",
+    "start": 24.508,
+    "end": 25.007
+  },
+  {
+    "word": "watt",
+    "start": 25.042,
+    "end": 25.228
+  },
+  {
+    "word": "charging.",
+    "start": 25.263,
+    "end": 25.704
+  },
+  {
+    "word": "Six.",
+    "start": 26.227,
+    "end": 26.679
+  },
+  {
+    "word": "Moto",
+    "start": 26.923,
+    "end": 27.155
+  },
+  {
+    "word": "G",
+    "start": 27.213,
+    "end": 27.318
+  },
+  {
+    "word": "thirty-seven",
+    "start": 27.446,
+    "end": 27.887
+  },
+  {
+    "word": "Power.",
+    "start": 27.933,
+    "end": 28.293
+  },
+  {
+    "word": "My",
+    "start": 28.572,
+    "end": 28.676
+  },
+  {
+    "word": "pick",
+    "start": 28.723,
+    "end": 28.874
+  },
+  {
+    "word": "for",
+    "start": 28.908,
+    "end": 29.001
+  },
+  {
+    "word": "natural",
+    "start": 29.036,
+    "end": 29.303
+  },
+  {
+    "word": "daylight",
+    "start": 29.338,
+    "end": 29.605
+  },
+  {
+    "word": "photos.",
+    "start": 29.64,
+    "end": 30.07
+  },
+  {
+    "word": "Five.",
+    "start": 30.453,
+    "end": 30.929
+  },
+  {
+    "word": "Realme",
+    "start": 31.312,
+    "end": 31.66
+  },
+  {
+    "word": "Narzo",
+    "start": 31.718,
+    "end": 32.078
+  },
+  {
+    "word": "one",
+    "start": 32.136,
+    "end": 32.252
+  },
+  {
+    "word": "hundred",
+    "start": 32.287,
+    "end": 32.484
+  },
+  {
+    "word": "X.",
+    "start": 32.519,
+    "end": 32.891
+  },
+  {
+    "word": "The",
+    "start": 33.228,
+    "end": 33.332
+  },
+  {
+    "word": "biggest",
+    "start": 33.437,
+    "end": 33.704
+  },
+  {
+    "word": "battery",
+    "start": 33.738,
+    "end": 33.971
+  },
+  {
+    "word": "here,",
+    "start": 34.005,
+    "end": 34.296
+  },
+  {
+    "word": "at",
+    "start": 34.447,
+    "end": 34.586
+  },
+  {
+    "word": "eight",
+    "start": 34.656,
+    "end": 34.83
+  },
+  {
+    "word": "thousand",
+    "start": 34.853,
+    "end": 35.132
+  },
+  {
+    "word": "milliamp",
+    "start": 35.178,
+    "end": 35.48
+  },
+  {
+    "word": "hours.",
+    "start": 35.515,
+    "end": 35.944
+  },
+  {
+    "word": "Four.",
+    "start": 36.188,
+    "end": 36.618
+  },
+  {
+    "word": "Poco",
+    "start": 36.769,
+    "end": 37.059
+  },
+  {
+    "word": "M",
+    "start": 37.105,
+    "end": 37.21
+  },
+  {
+    "word": "eight",
+    "start": 37.256,
+    "end": 37.407
+  },
+  {
+    "word": "X.",
+    "start": 37.442,
+    "end": 37.779
+  },
+  {
+    "word": "Almost",
+    "start": 37.988,
+    "end": 38.324
+  },
+  {
+    "word": "the",
+    "start": 38.359,
+    "end": 38.429
+  },
+  {
+    "word": "same",
+    "start": 38.464,
+    "end": 38.615
+  },
+  {
+    "word": "capacity",
+    "start": 38.649,
+    "end": 39.079
+  },
+  {
+    "word": "for",
+    "start": 39.114,
+    "end": 39.207
+  },
+  {
+    "word": "over",
+    "start": 39.242,
+    "end": 39.369
+  },
+  {
+    "word": "fifteen",
+    "start": 39.416,
+    "end": 39.671
+  },
+  {
+    "word": "hundred",
+    "start": 39.694,
+    "end": 39.892
+  },
+  {
+    "word": "rupees",
+    "start": 39.915,
+    "end": 40.147
+  },
+  {
+    "word": "less.",
+    "start": 40.194,
+    "end": 40.565
+  },
+  {
+    "word": "Three.",
+    "start": 40.902,
+    "end": 41.32
+  },
+  {
+    "word": "Lava",
+    "start": 41.703,
+    "end": 42.016
+  },
+  {
+    "word": "Virat",
+    "start": 42.063,
+    "end": 42.33
+  },
+  {
+    "word": "V",
+    "start": 42.376,
+    "end": 42.446
+  },
+  {
+    "word": "one",
+    "start": 42.887,
+    "end": 43.084
+  },
+  {
+    "word": "Pro.",
+    "start": 43.119,
+    "end": 43.56
+  },
+  {
+    "word": "Six",
+    "start": 43.897,
+    "end": 44.118
+  },
+  {
+    "word": "gigs",
+    "start": 44.164,
+    "end": 44.35
+  },
+  {
+    "word": "of",
+    "start": 44.385,
+    "end": 44.443
+  },
+  {
+    "word": "RAM",
+    "start": 44.489,
+    "end": 44.71
+  },
+  {
+    "word": "for",
+    "start": 44.756,
+    "end": 44.861
+  },
+  {
+    "word": "under",
+    "start": 44.907,
+    "end": 45.058
+  },
+  {
+    "word": "fifteen",
+    "start": 45.093,
+    "end": 45.36
+  },
+  {
+    "word": "thousand.",
+    "start": 45.395,
+    "end": 45.79
+  },
+  {
+    "word": "Two.",
+    "start": 46.126,
+    "end": 46.533
+  },
+  {
+    "word": "Samsung",
+    "start": 46.869,
+    "end": 47.438
+  },
+  {
+    "word": "Galaxy",
+    "start": 47.485,
+    "end": 47.914
+  },
+  {
+    "word": "F",
+    "start": 47.961,
+    "end": 48.112
+  },
+  {
+    "word": "seventy",
+    "start": 48.263,
+    "end": 48.565
+  },
+  {
+    "word": "E.",
+    "start": 48.599,
+    "end": 48.971
+  },
+  {
+    "word": "Six",
+    "start": 49.25,
+    "end": 49.459
+  },
+  {
+    "word": "years",
+    "start": 49.505,
+    "end": 49.702
+  },
+  {
+    "word": "of",
+    "start": 49.737,
+    "end": 49.795
+  },
+  {
+    "word": "updates",
+    "start": 49.865,
+    "end": 50.213
+  },
+  {
+    "word": "make",
+    "start": 50.248,
+    "end": 50.376
+  },
+  {
+    "word": "it",
+    "start": 50.411,
+    "end": 50.469
+  },
+  {
+    "word": "a",
+    "start": 50.492,
+    "end": 50.515
+  },
+  {
+    "word": "keeper.",
+    "start": 50.55,
+    "end": 50.91
+  },
+  {
+    "word": "One.",
+    "start": 51.432,
+    "end": 51.827
+  },
+  {
+    "word": "A",
+    "start": 52.21,
+    "end": 52.361
+  },
+  {
+    "word": "I",
+    "start": 52.547,
+    "end": 52.663
+  },
+  {
+    "word": "Plus",
+    "start": 52.791,
+    "end": 53.046
+  },
+  {
+    "word": "Nova",
+    "start": 53.116,
+    "end": 53.464
+  },
+  {
+    "word": "Two",
+    "start": 53.847,
+    "end": 54.033
+  },
+  {
+    "word": "Power.",
+    "start": 54.103,
+    "end": 54.52
+  },
+  {
+    "word": "The",
+    "start": 54.799,
+    "end": 54.915
+  },
+  {
+    "word": "Dimensity",
+    "start": 54.95,
+    "end": 55.368
+  },
+  {
+    "word": "seventy-one",
+    "start": 55.438,
+    "end": 55.832
+  },
+  {
+    "word": "hundred",
+    "start": 55.856,
+    "end": 56.076
+  },
+  {
+    "word": "chip,",
+    "start": 56.111,
+    "end": 56.494
+  },
+  {
+    "word": "an",
+    "start": 56.773,
+    "end": 56.889
+  },
+  {
+    "word": "ultrawide",
+    "start": 56.947,
+    "end": 57.342
+  },
+  {
+    "word": "camera,",
+    "start": 57.377,
+    "end": 57.818
+  },
+  {
+    "word": "and",
+    "start": 58.096,
+    "end": 58.224
+  },
+  {
+    "word": "a",
+    "start": 58.259,
+    "end": 58.294
+  },
+  {
+    "word": "huge",
+    "start": 58.363,
+    "end": 58.619
+  },
+  {
+    "word": "battery",
+    "start": 58.654,
+    "end": 59.014
+  },
+  {
+    "word": "make",
+    "start": 59.095,
+    "end": 59.234
+  },
+  {
+    "word": "this",
+    "start": 59.257,
+    "end": 59.362
+  },
+  {
+    "word": "my",
+    "start": 59.408,
+    "end": 59.49
+  },
+  {
+    "word": "all-round",
+    "start": 59.536,
+    "end": 59.862
+  },
+  {
+    "word": "pick.",
+    "start": 59.908,
+    "end": 60.233
+  },
+  {
+    "word": "For",
+    "start": 60.616,
+    "end": 60.755
+  },
+  {
+    "word": "gaming,",
+    "start": 60.814,
+    "end": 61.162
+  },
+  {
+    "word": "go",
+    "start": 61.197,
+    "end": 61.324
+  },
+  {
+    "word": "Nova.",
+    "start": 61.406,
+    "end": 61.766
+  },
+  {
+    "word": "For",
+    "start": 62.044,
+    "end": 62.172
+  },
+  {
+    "word": "long-term",
+    "start": 62.23,
+    "end": 62.613
+  },
+  {
+    "word": "support,",
+    "start": 62.671,
+    "end": 63.077
+  },
+  {
+    "word": "go",
+    "start": 63.147,
+    "end": 63.263
+  },
+  {
+    "word": "Samsung.",
+    "start": 63.321,
+    "end": 63.867
+  }
+]

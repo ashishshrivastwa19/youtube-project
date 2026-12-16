@@ -1,0 +1,112 @@
+[
+  [
+    15,
+    "vivo",
+    "T5 Lite",
+    "17,999",
+    "4 + 64",
+    "6,500 mAh",
+    "Strong endurance, limited storage",
+    20,
+    "#9bafff"
+  ],
+  [
+    29,
+    "OnePlus",
+    "N6x",
+    "18,749",
+    "4 + 64",
+    "7,000 mAh",
+    "Only 15 W charging",
+    34,
+    "#ffa38e"
+  ],
+  [
+    40,
+    "iQOO",
+    "Z11 Lite",
+    "17,499",
+    "4 + 64",
+    "44 W charging",
+    "₹500 less than the vivo T5 Lite",
+    46,
+    "#9bdcf7"
+  ],
+  [
+    55,
+    "OPPO",
+    "A6s",
+    "19,999",
+    "4 + 128",
+    "128 GB storage",
+    "Plus 45 W charging",
+    60,
+    "#a6efd0"
+  ],
+  [
+    67,
+    "Motorola",
+    "Moto G37 Power",
+    "19,999",
+    "4 + 64",
+    "50 MP camera",
+    "Natural colours in daylight",
+    72,
+    "#ffd676"
+  ],
+  [
+    78,
+    "realme",
+    "Narzo 100x",
+    "19,999",
+    "4 + 128",
+    "8,000 mAh",
+    "Biggest battery on this list",
+    84,
+    "#ffae66"
+  ],
+  [
+    93,
+    "POCO",
+    "M8x",
+    "18,440",
+    "4 + 128",
+    "7,900 mAh",
+    "₹1,559 less than the Narzo",
+    98,
+    "#ffe45c"
+  ],
+  [
+    108,
+    "Lava",
+    "Virat V1 Pro",
+    "14,999",
+    "6 + 128",
+    "6 GB RAM",
+    "Lowest price on this list",
+    114,
+    "#f7aeca"
+  ],
+  [
+    122,
+    "Samsung",
+    "Galaxy F70e",
+    "15,899",
+    "4 + 128",
+    "6 years of updates",
+    "OS and security from launch",
+    128,
+    "#9cbaff"
+  ],
+  [
+    136,
+    "Ai+",
+    "Nova 2 Power",
+    "17,999",
+    "6 + 128",
+    "Dimensity 7100",
+    "My all-round pick",
+    143,
+    "#c1fa57"
+  ]
+]

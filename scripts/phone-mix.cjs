@@ -1,0 +1,6 @@
+﻿const {execFileSync}=require('child_process'),path=require('path')
+const ff=path.resolve('node_modules/@ffmpeg-installer/win32-x64/ffmpeg.exe')
+process.chdir(path.resolve('videos/india20k'))
+const run=args=>execFileSync(ff,['-loglevel','error','-y',...args],{stdio:'inherit'})
+if(!process.argv.includes('--mux'))run(['-i','audio/narration.wav','-f','s16le','-ar','44100','-ac','1','-i','audio/music.pcm','-filter_complex','[1:a]volume=0.115[bed];[0:a][bed]amix=inputs=2:duration=longest:dropout_transition=0,loudnorm=I=-16:TP=-1.8:LRA=7,aresample=48000','-ar','48000','-ac','2','-c:a','aac','-b:a','192k','audio/master.m4a'])
+if(!process.argv.includes('--audio'))run(['-i','visuals.mp4','-i','audio/master.m4a','-map','0:v:0','-map','1:a:0','-c','copy','-metadata','title=Top 10 phones under INR 20,000 in India | December 2026','-movflags','+faststart','Top-10-India.mp4'])

@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Frame time</title>
+<script src="gsap.min.js"></script><style>
+body{margin:0;color:#fff;font: bold 54px Arial;background:#101322}
+main{width:1080px;height:1920px;overflow:hidden;position:relative;background:radial-gradient(ellipse at 80% 35%,#283269,transparent 64%)}
+header,section,footer{position:absolute;left:90px;width:900px}
+header,footer{top:230px;font: bold 32px monospace;letter-spacing:6px;color:#91aaff}
+section{top:590px} strong{display:block;font-size:205px;letter-spacing:-11px;color:#c3fc63;margin:36px 0}
+aside{display:flex;gap:8px;margin:100px 0 55px} i{background:#c3fc63;height:122px;flex:1;border-radius:6px}
+footer{top:1580px;height:8px;background:#91aaff;transform-origin:left}
+</style></head><body><main data-composition-id="main" data-start="0" data-width="1080" data-height="1920" data-duration="9.04984126984127">
+<header>EDITING BASICS  /  01</header><audio id="voice" data-start="0" data-track-index="1" data-duration="8.69984126984127" src="audio/narration.wav"></audio><footer></footer><section id="s0">How long is<strong>1 frame</strong><aside><i></i></aside>of video?</section><section id="s1">30 frames per second<strong>33.3 ms</strong><aside><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></aside>per frame</section><section id="s2">60 frames per second<strong>16.7 ms</strong><aside><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></aside>Half the time per frame</section></main><script>const t=gsap.timeline({paused:true});window.__timelines={main:t};t.from("#s0",{opacity:0,y:55,duration:.3},0).from("#s0 i",{scaleY:0,stagger:.023,duration:.35},0.2);t.to("#s0",{opacity:0,duration:.18},1.6780000000000002);t.from("#s1",{opacity:0,y:55,duration:.3},1.858).from("#s1 i",{scaleY:0,stagger:.023,duration:.35},2.0580000000000003);t.to("#s1",{opacity:0,duration:.18},5.579000000000001);t.from("#s2",{opacity:0,y:55,duration:.3},5.759).from("#s2 i",{scaleY:0,stagger:.023,duration:.35},5.9590000000000005);t.from("footer",{scaleX:0,ease:"none",duration:9.04984126984127},0);</script></body></html>

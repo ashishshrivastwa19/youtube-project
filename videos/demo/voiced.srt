@@ -1,0 +1,20 @@
+1
+00:00:00,058 --> 00:00:01,474
+How long is a single frame?
+
+2
+00:00:01,858 --> 00:00:03,262
+At thirty frames per second,
+
+3
+00:00:03,413 --> 00:00:05,422
+each frame lasts about
+thirty-three milliseconds.
+
+4
+00:00:05,759 --> 00:00:06,757
+Double the frame rate,
+
+5
+00:00:06,908 --> 00:00:08,464
+and each frame lasts half as long.
